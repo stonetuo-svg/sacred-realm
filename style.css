@@ -1,0 +1,52 @@
+/* 复制下面全部内容到 style.css */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; }
+body.sy1 { font-family: 'STKaiti','KaiTi','楷体','STSong','SimSun',serif; background: #d8c8a4; color: #3a2a1c; min-height: 100vh; display: flex; flex-direction: column; }
+a { text-decoration: none; color: inherit; }
+.tb1 { width: 100%; height: 80px; background: #4a3d33; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.dh1 { display: flex; align-items: center; gap: 120px; }
+.dh1-a { color: #e6dccb; font-size: 20px; letter-spacing: 2px; padding: 6px 0; position: relative; font-family: 'STKaiti','KaiTi',serif; }
+.dh1-a.active { color: #ffffff; border-bottom: 2px solid #e6dccb; }
+.dh1-a:hover { color: #ffffff; }
+.yj1 { width: 100%; text-align: center; padding: 14px 0; background: #4a3d33; color: #c9bfa9; font-size: 14px; letter-spacing: 3px; flex-shrink: 0; }
+.fm1 { position: relative; width: 100%; flex: 1; min-height: calc(100vh - 80px - 46px); overflow: hidden; }
+.fm1-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+.fm1-mask { position: absolute; inset: 0; background: rgba(60,40,25,0.12); }
+.fm1-text { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; z-index: 2; }
+.bt1 { font-size: 130px; color: #d4a64a; letter-spacing: 24px; font-family: 'STKaiti','KaiTi','华文行楷',serif; font-weight: bold; text-shadow: 2px 4px 8px rgba(0,0,0,0.55); padding-left: 24px; }
+.ft1 { margin-top: 90px; font-size: 26px; color: #d4a64a; letter-spacing: 6px; font-family: 'STKaiti','KaiTi',serif; text-shadow: 1px 2px 4px rgba(0,0,0,0.5); }
+.ml1 { flex: 1; padding: 40px 40px 30px; background-image: url('img/导览目录底图.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; }
+.ml1-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; max-width: 1320px; margin: 0 auto; }
+.kp1 { display: block; cursor: pointer; transition: transform 0.25s; }
+.kp1:hover { transform: translateY(-4px); }
+.kp1-img { width: 100%; aspect-ratio: 9 / 16; background-size: cover; background-position: center; background-repeat: no-repeat; border: 1px solid #6b5a48; }
+.kp1-name { margin-top: 18px; text-align: center; font-size: 28px; letter-spacing: 6px; color: #2e1f12; font-family: 'STKaiti','KaiTi','华文行楷',serif; font-weight: bold; }
+.bh-page { background: #2a221b; }
+.bh1 { flex: 1; width: 100%; position: relative; display: flex; align-items: stretch; }
+.bh1-img { position: relative; width: 100%; background-size: cover; background-position: center; background-repeat: no-repeat; }
+.rd1 { position: absolute; width: 38px; height: 38px; border-radius: 50%; background: #4a3d33; border: 2px solid #f4e9d2; color: #f4e9d2; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: bold; font-family: Arial,sans-serif; transform: translate(-50%,-50%); box-shadow: 0 2px 6px rgba(0,0,0,0.5); cursor: pointer; transition: transform 0.2s,background 0.2s; }
+.rd1:hover { background: #d4a64a; color: #2a1d10; transform: translate(-50%,-50%) scale(1.15); }
+.rd1::before { content: ""; position: absolute; inset: -8px; border-radius: 50%; border: 1px solid rgba(244,233,210,0.4); pointer-events: none; }
+.jd-page { background: #2a221b; }
+.jd1 { position: relative; flex: 1; width: 100%; overflow: hidden; }
+.jd1-bg { position: absolute; inset: 0; background-size: cover; background-position: center; background-repeat: no-repeat; }
+.jd1-card { position: absolute; right: 80px; top: 50%; transform: translateY(-50%); width: 380px; padding: 36px 32px 36px 36px; background: rgba(216,200,164,0.45); backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,0.25); border-radius: 10px; color: #2e1f10; }
+.jd1-bt { font-size: 32px; letter-spacing: 4px; color: #2a1c0e; margin-bottom: 18px; font-family: 'STKaiti','KaiTi',serif; font-weight: bold; }
+.jd1-wz { font-size: 18px; line-height: 2; text-indent: 2em; color: #2a1c0e; letter-spacing: 1px; font-family: 'STKaiti','KaiTi',serif; }
+.jd1-nav { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); display: flex; gap: 50px; align-items: center; z-index: 3; }
+.jd1-nav a { color: #f4e9d2; font-size: 18px; letter-spacing: 3px; padding: 6px 16px; background: rgba(42,28,14,0.55); border: 1px solid rgba(244,233,210,0.35); }
+.jd1-nav a:hover { background: rgba(212,166,74,0.7); color: #2a1c0e; }
+.jd1-seq { position: absolute; top: 30px; left: 40px; color: #f4e9d2; font-size: 18px; letter-spacing: 4px; background: rgba(42,28,14,0.55); border: 1px solid rgba(244,233,210,0.35); padding: 6px 18px; z-index: 3; font-family: 'STKaiti','KaiTi',serif; }
+.jd1-qjbtn { display: inline-block; margin-top: 22px; padding: 8px 22px; background: #4a3d33; color: #f4e9d2; font-size: 16px; letter-spacing: 3px; border: 1px solid #6b5a48; font-family: 'STKaiti','KaiTi',serif; }
+.jd1-qjbtn:hover { background: #d4a64a; color: #2a1c0e; }
+.jd1-qjmask { display: none; position: fixed; inset: 0; background: #000000; z-index: 9999; align-items: center; justify-content: center; }
+#panoramaViewer { width: 100%; height: 100%; }
+.jd1-qjclose { position: fixed; top: 24px; right: 36px; z-index: 10000; color: #f4e9d2; font-size: 18px; letter-spacing: 3px; cursor: pointer; background: rgba(74,61,51,0.85); backdrop-filter: blur(4px); padding: 6px 18px; border: 1px solid #6b5a48; border-radius: 4px; }
+.jd1-qjclose:hover { background: #d4a64a; color: #2a1c0e; }
+.ln-page { background: #d8c8a4; }
+.ln1 { flex: 1; position: relative; width: 100%; display: flex; flex-direction: column; }
+.ln1-bg { width: 100%; flex: 1; background-size: cover; background-position: center; background-repeat: no-repeat; min-height: 60vh; }
+.ln1-text { position: absolute; bottom: 40px; left: 0; right: 0; text-align: center; padding: 0 60px; color: #2a1c0e; font-family: 'STKaiti','KaiTi','华文行楷',serif; font-weight: bold; text-shadow: 0 1px 2px rgba(255,255,255,0.5); }
+.ln1-text p { font-size: 22px; line-height: 1.9; letter-spacing: 4px; }
+@media (max-width:1200px) { .bt1 { font-size:90px; letter-spacing:16px; } .ft1 { font-size:20px; margin-top:60px; } .dh1 { gap:60px; } .kp1-name { font-size:22px; } .ln1-text p { font-size:18px; } }
+@media (max-width:800px) { .tb1 { height:60px; } .dh1 { gap:24px; } .dh1-a { font-size:16px; } .bt1 { font-size:56px; letter-spacing:10px; } .ft1 { font-size:14px; margin-top:40px; letter-spacing:2px; } .ml1-grid { grid-template-columns:repeat(2,1fr); } .jd1-card { right:20px; left:20px; width:auto; } .ln1-text p { font-size:14px; letter-spacing:1px; } .ln1-text { padding:0 20px; bottom:20px; } }
